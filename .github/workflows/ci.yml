@@ -29,10 +29,24 @@ jobs:
           python3 -IB verify.py --check
           python3 -B -m unittest test_verify.py -v
 
-      - name: Zero-PII and local-path gate
+      - name: Zero-PII and English-only code gate
         run: |
-          if grep -rnE '/Users/|/Volumes/|/private/|@gmail\.com|Alexandria|Hanlim|한림|Hosang' --exclude-dir=.git --exclude=LICENSE --exclude-dir=.github . ; then
-            echo "Forbidden local path or PII detected" >&2
-            exit 1
-          fi
-          echo "ZERO_PII_GATE_OK"
+          python3 - <<'PY'
+          import pathlib, re, sys
+          bad_tokens = ("/Users/", "/Volumes/", "/private/", "@gmail.com", "Alexandria", "Hanlim", "Hosang")
+          ko_re = re.compile(r"[\uac00-\ud7a3]")
+          hits = []
+          for p in pathlib.Path(".").rglob("*"):
+              if not p.is_file() or ".git" in p.parts or ".github" in p.parts or p.name == "LICENSE":
+                  continue
+              txt = p.read_text(encoding="utf-8", errors="ignore")
+              for tok in bad_tokens:
+                  if tok in txt:
+                      hits.append(f"{p}:token={tok}")
+              if p.suffix in {".py", ".json", ".tsv"} and ko_re.search(txt):
+                  hits.append(f"{p}:non_english_char")
+          if hits:
+              print("GATE_FAIL:", hits, file=sys.stderr)
+              sys.exit(1)
+          print("ZERO_PII_AND_ENGLISH_CODE_GATE_OK")
+          PY
