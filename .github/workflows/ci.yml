@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Run offline thermodynamic & tamper verification
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          python3 -IB verify.py --check
+          python3 -B -m unittest test_verify.py -v
+
+      - name: Zero-PII and local-path gate
+        run: |
+          if grep -rnE '/Users/|/Volumes/|/private/|@gmail\.com|Alexandria|Hanlim|한림|Hosang' --exclude-dir=.git --exclude=LICENSE --exclude-dir=.github . ; then
+            echo "Forbidden local path or PII detected" >&2
+            exit 1
+          fi
+          echo "ZERO_PII_GATE_OK"

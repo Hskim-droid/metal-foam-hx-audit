@@ -1,0 +1,10 @@
+metric	unit	reported_avg	s1	s2	s3	s4
+volume	mL	29.3	27.8	29.7	30.8	28.9
+surface_area_to_volume_exterior	um2/um3	0.00166	0.00175	0.00154	0.00160	0.00175
+surface_area_to_volume_interior	um2/um3	0.00391	0.00397	0.00370	0.00381	0.00416
+surface_area_enhancement_exterior	pct	1257	1285	1204	1214	1326
+surface_area_enhancement_interior	pct	1955	1985	1849	1906	2080
+porosity_exterior	vol_pct	80.0	80.8	79.6	78.9	80.6
+porosity_interior	vol_pct	65.9	62.9	68.7	65.0	66.9
+avg_pore_size_exterior	um	1924	1757	2028	2031	1879
+avg_pore_size_interior	um	2084	1874	2386	1996	2079

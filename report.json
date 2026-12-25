@@ -1,0 +1,218 @@
+{
+  "crossref_metadata": {
+    "checked_at": "2026-12-22T08:49:04+00:00",
+    "license": [
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "relations": [],
+    "updated_by": 0
+  },
+  "doi": "10.3390/met14070750",
+  "eq3_efficiency_crosscheck": {
+    "max_dT_65.4_to_18.2": [
+      {
+        "Q_max_W": "3229.63",
+        "implied_Q_at_foam_peak_eps_17_8_W": "574.87",
+        "implied_eps_for_table2_pct": "5.82",
+        "m_W_g_s": "16.36",
+        "table2_air_W": 188
+      },
+      {
+        "Q_max_W": "6455.31",
+        "implied_eps_for_table2_pct": "4.37",
+        "m_W_g_s": "32.70",
+        "table2_air_W": 282
+      },
+      {
+        "Q_max_W": "9682.96",
+        "implied_eps_for_table2_pct": "3.09",
+        "m_W_g_s": "49.05",
+        "table2_air_W": 299
+      }
+    ],
+    "mid_dT_65.25_to_19.15": [
+      {
+        "Q_max_W": "3154.21",
+        "implied_Q_at_foam_peak_eps_17_8_W": "561.45",
+        "implied_eps_for_table2_pct": "5.96",
+        "m_W_g_s": "16.36",
+        "table2_air_W": 188
+      },
+      {
+        "Q_max_W": "6304.56",
+        "implied_eps_for_table2_pct": "4.47",
+        "m_W_g_s": "32.70",
+        "table2_air_W": 282
+      },
+      {
+        "Q_max_W": "9456.84",
+        "implied_eps_for_table2_pct": "3.16",
+        "m_W_g_s": "49.05",
+        "table2_air_W": 299
+      }
+    ],
+    "min_dT_65.1_to_20.1": [
+      {
+        "Q_max_W": "3078.79",
+        "implied_Q_at_foam_peak_eps_17_8_W": "548.02",
+        "implied_eps_for_table2_pct": "6.11",
+        "m_W_g_s": "16.36",
+        "table2_air_W": 188
+      },
+      {
+        "Q_max_W": "6153.81",
+        "implied_eps_for_table2_pct": "4.58",
+        "m_W_g_s": "32.70",
+        "table2_air_W": 282
+      },
+      {
+        "Q_max_W": "9230.72",
+        "implied_eps_for_table2_pct": "3.24",
+        "m_W_g_s": "49.05",
+        "table2_air_W": 299
+      }
+    ]
+  },
+  "license": "CC BY 4.0",
+  "manufacturing_and_blower_gaps": {
+    "air_pressure_drop_measured": false,
+    "fan_or_pump_power_measured": false,
+    "finned_tube_baseline_present": false,
+    "table2_excluded_from_manufacturing_judgment": true,
+    "water_pressure_drop_measured": false
+  },
+  "natural_convection_arithmetic": {
+    "high_flow_49_05": {
+      "copper_W": 34.7,
+      "exact_increase_pct": "839.48",
+      "exact_ratio_pct": "939.48",
+      "foam_W": 326,
+      "text_claimed_increase_pct": 840
+    },
+    "low_flow_16_36": {
+      "copper_W": 16.7,
+      "exact_increase_pct": "1187.43",
+      "exact_ratio_pct": "1287.43",
+      "foam_W": 215,
+      "text_claimed_increase_pct": 1270
+    }
+  },
+  "pdf_sha256": "097921ca91ac3f88015ac51003c7a477b86b36b40cac5862026d507f5b9d2197",
+  "pdf_text_audit": {
+    "fan_mentions_pp4_11": 2,
+    "fan_power_mentions_pp4_11": 0,
+    "page_count": 12,
+    "pdf_verified": true,
+    "pressure_drop_mentions_pp4_11": 0,
+    "pumping_power_mentions_pp4_11": 0
+  },
+  "pdf_url": "https://mdpi-res.com/d_attachment/metals/metals-14-00750/article_deploy/metals-14-00750-v2.pdf",
+  "table1_micro_ct_dispersion": {
+    "avg_pore_size_exterior": {
+      "computed_mean": 1923.75,
+      "max": 2031.0,
+      "min": 1757.0,
+      "reported_avg": 1924.0,
+      "sample_cv_pct": 6.8555,
+      "unit": "um"
+    },
+    "avg_pore_size_interior": {
+      "computed_mean": 2083.75,
+      "max": 2386.0,
+      "min": 1874.0,
+      "reported_avg": 2084.0,
+      "sample_cv_pct": 10.4803,
+      "unit": "um"
+    },
+    "porosity_exterior": {
+      "computed_mean": 79.975,
+      "max": 80.8,
+      "min": 78.9,
+      "reported_avg": 80.0,
+      "sample_cv_pct": 1.1108,
+      "unit": "vol_pct"
+    },
+    "porosity_interior": {
+      "computed_mean": 65.875,
+      "max": 68.7,
+      "min": 62.9,
+      "reported_avg": 65.9,
+      "sample_cv_pct": 3.7847,
+      "unit": "vol_pct"
+    },
+    "surface_area_enhancement_exterior": {
+      "computed_mean": 1257.25,
+      "max": 1326.0,
+      "min": 1204.0,
+      "reported_avg": 1257.0,
+      "sample_cv_pct": 4.6385,
+      "unit": "pct"
+    },
+    "surface_area_enhancement_interior": {
+      "computed_mean": 1955.0,
+      "max": 2080.0,
+      "min": 1849.0,
+      "reported_avg": 1955.0,
+      "sample_cv_pct": 5.1289,
+      "unit": "pct"
+    },
+    "surface_area_to_volume_exterior": {
+      "computed_mean": 0.00166,
+      "max": 0.00175,
+      "min": 0.00154,
+      "reported_avg": 0.00166,
+      "sample_cv_pct": 6.432,
+      "unit": "um2/um3"
+    },
+    "surface_area_to_volume_interior": {
+      "computed_mean": 0.00391,
+      "max": 0.00416,
+      "min": 0.0037,
+      "reported_avg": 0.00391,
+      "sample_cv_pct": 5.1194,
+      "unit": "um2/um3"
+    },
+    "volume": {
+      "computed_mean": 29.3,
+      "max": 30.8,
+      "min": 27.8,
+      "reported_avg": 29.3,
+      "sample_cv_pct": 4.3261,
+      "unit": "mL"
+    }
+  },
+  "table2_air_vs_water_audit": {
+    "diagnosis": "Table 2 air column (188, 282, 299 W) aligns with bare copper tube (Fig. 4 & Fig. 6 copper curves: eps 3.1-6.1%), not aluminium foam (Fig. 5 ~560/990/1235 W & Fig. 6 peak eps 17.8% -> 548-575 W at 16.36 g/s).",
+    "middle_row_exceeds_claimed_upper": true,
+    "rows": [
+      {
+        "air_W": 188,
+        "air_to_water16_pct": "17.6692",
+        "air_to_water49_pct": "13.3999",
+        "exceeds_text_upper_20_3_pct": false,
+        "warm_water_g_s": "16.4",
+        "water_16_4_W": 1064
+      },
+      {
+        "air_W": 282,
+        "air_to_water16_pct": "21.7425",
+        "air_to_water49_pct": "16.0227",
+        "exceeds_text_upper_20_3_pct": true,
+        "warm_water_g_s": "32.7",
+        "water_16_4_W": 1297
+      },
+      {
+        "air_W": 299,
+        "air_to_water16_pct": "20.3263",
+        "air_to_water49_pct": "16.7132",
+        "exceeds_text_upper_20_3_pct": true,
+        "warm_water_g_s": "49.0",
+        "water_16_4_W": 1471
+      }
+    ],
+    "text_claimed_range_pct": [
+      17.7,
+      20.3
+    ]
+  }
+}
